@@ -11,7 +11,7 @@ class PrayerRepository {
 
     suspend fun getPrayers(): List<Prayer> =
         withContext(Dispatchers.IO) {
-            delay(2000L) // simulated network latency
+            delay(5000L) // simulated network latency (cukup waktu untuk tes rotate)
             samplePrayers
         }
 
